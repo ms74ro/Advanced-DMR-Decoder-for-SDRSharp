@@ -83,10 +83,10 @@ Nu sunt implementate:
 ## Instalare
 
 1. Închide SDR#.
-2. Copiază folderul `ms74ro.DMR` din arhivă în folderul `Plugins` al instalării tale SDR#. SDR# încarcă orice `*.dll` din `Plugins` și din subfoldere.
-3. **Vocea (opțional):** vocea AMBE+2 are nevoie de `mbelib.dll` (licență ISC, https://github.com/szechyjs/mbelib), care nu face parte din arhivă. Pune-l lângă `SDRSharp.DMR.dll`. Fără el, pluginul decodează tot, mai puțin audio-ul.
-4. Pornește SDR#. Pluginul apare în sub-meniul **Plugins** al SDR#, cu numele `FFT : DMR Decoder`.
+2. Copiază folderul `ms74ro.DMR` din arhivă în folderul `Plugins` al instalării tale SDR#. SDR# încarcă orice `*.dll` din `Plugins` și din subfoldere. Folderul conține pluginul (`SDRSharp.DMR.dll`), `mbelib.dll` și fișierele README.
+3. Pornește SDR#. Pluginul apare în sub-meniul **Plugins** al SDR#, cu numele `FFT : DMR Decoder`.
 
+`mbelib.dll` este codecul de voce AMBE+2 (https://github.com/szechyjs/mbelib, licență ISC, nota de copyright în `mbelib-LICENSE.txt`). Fără el, pluginul decodează tot, mai puțin audio-ul. Despre brevete vezi nota legală de la sfârșit.
 ## Cum se folosește
 
 ### Ascultarea unui canal DMR (Airspy, RTL-SDR...)

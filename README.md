@@ -81,10 +81,10 @@ Not implemented:
 ## Installation
 
 1. Close SDR#.
-2. Copy the folder `ms74ro.DMR` of the archive into the `Plugins` folder of your SDR# installation. SDR# loads every `*.dll` in `Plugins` and its subfolders.
-3. **Voice (optional):** the AMBE+2 voice needs `mbelib.dll` (ISC licence, https://github.com/szechyjs/mbelib), which is not part of the archive. Put it next to `SDRSharp.DMR.dll`. Without it the plugin decodes everything except the audio.
-4. Start SDR#. The plugin is in the **Plugins** sub-menu of SDR#, listed as `FFT : DMR Decoder`.
+2. Copy the folder `ms74ro.DMR` of the archive into the `Plugins` folder of your SDR# installation. SDR# loads every `*.dll` in `Plugins` and its subfolders. The folder holds the plugin (`SDRSharp.DMR.dll`), `mbelib.dll` and the README files.
+3. Start SDR#. The plugin is in the **Plugins** sub-menu of SDR#, listed as `FFT : DMR Decoder`.
 
+`mbelib.dll` is the AMBE+2 voice codec (https://github.com/szechyjs/mbelib, ISC licence, copyright notice in `mbelib-LICENSE.txt`). Without it the plugin decodes everything except the audio. See the legal notice at the end about patents.
 ## How to use
 
 ### Listening to a DMR channel (Airspy, RTL-SDR, ...)
