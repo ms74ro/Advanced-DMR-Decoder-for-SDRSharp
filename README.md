@@ -4,6 +4,8 @@ A DMR (ETSI TS 102 361) decoder plugin for SDR#. It works with any SDR# source (
 
 Binary release only: the source code is not published.
 
+This is an independent third-party plugin for SDR#. It is not made, certified or endorsed by Airspy.
+
 ## Screenshots
 
 Illustrations (mock-ups) of the windows; the real windows follow the SDR# theme.
