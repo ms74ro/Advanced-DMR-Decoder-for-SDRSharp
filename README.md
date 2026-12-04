@@ -2,8 +2,6 @@
 
 A DMR (ETSI TS 102 361) decoder plugin for SDR#. It works with any SDR# source (Airspy, RTL-SDR, SDRplay, SpyServer, IQ recordings) because it decodes the channel SDR# has already tuned and filtered, not the device itself.
 
-Romanian version: [README.ro.md](README.ro.md).
-
 Binary release only: the source code is not published.
 
 ## Screenshots
