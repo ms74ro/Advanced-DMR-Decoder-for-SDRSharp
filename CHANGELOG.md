@@ -1,0 +1,8 @@
+# Changelog
+
+Changes since the first public release (1.5.10).
+
+## 1.5.11
+
+- **Select Tabs on Signal** (new box in the plugin window, on by default): when a call or message is received, the **DMR Calls** and **DMR Signal** tabs are selected in SDR#, if the windows are open. A repeater with no call (only sync and Short LC rows) does not trigger it. 5 seconds after the last event or voice, the tabs that were selected before come back, unless you selected another tab meanwhile. If both windows are docked in the same tab group, only DMR Calls is selected. The keyboard focus does not change.
+- The version number in the plugin window is now a link to the GitHub page of the plugin.
