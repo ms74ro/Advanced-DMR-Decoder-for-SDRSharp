@@ -8,7 +8,7 @@ This is an independent third-party plugin for SDR#. It is not made, certified or
 
 ## Screenshots
 
-Illustrations (mock-ups) of the windows; the real windows follow the SDR# theme.
+The plugin's own windows, drawn by the plugin itself with sample data (no live signal; the station names are fictitious). In SDR# they follow the SDR# theme.
 
 ![The plugin window](docs/images/panel.png)
 
@@ -135,6 +135,7 @@ In SDR#, open the **Recording** plugin, select **Baseband** and record for 1 to 
 | **Control Channel (Hz)** | The frequency the follower returns to. If it is 0 when the decoder is enabled, it is filled with the current frequency. |
 | **Channels (LPCN=MHz)** | Channel table for the grants, for example `1=451.125, 2=451.150`. Without it the grants are listed as "frequency unknown" and the VFO is not moved. |
 | **Follow Talkgroups** | Tier III only: follow only grants to these talkgroups, for example `100, 200`. Empty = follow every voice grant. It does not filter the audio. |
+| **Check for Updates** | Off by default. Once a day, while **Enabled** is ticked, the plugin asks GitHub (github.com/ms74ro) for the newest release and, if there is a newer one, shows "(vX available)" next to the version number, which then links to the download page. Nothing is downloaded or installed. The check sends a web request from your computer, which is why it is off by default. |
 
 ### Panels
 
