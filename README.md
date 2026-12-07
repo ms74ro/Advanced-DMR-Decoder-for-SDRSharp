@@ -67,12 +67,6 @@ Not implemented:
 
 ## Verification status
 
-- **FEC codes:** every code was checked bit for bit with a Python prototype on a real recording from the SigID Wiki (MS sourced, Color Code 13, a group call to TG 100 from ID 22, and a text message from 22 to 21). All checks passed:
-  - Golay(20,8), QR(16,7), BPTC(196,96), Hamming 15/13/16, RS(12,9), CRC-CCITT, CRC-9 and CRC-32;
-  - the rate 3/4 trellis, the embedded LC and the AMBE bit layout (756 of 756 Golay codewords valid).
-- **Voice:** all 756 AMBE frames of the recording decode through `mbelib.dll` with 0 errors.
-- **Plugin in SDR#:** the plugin was run in SDR# on the same recording. Calls, the text message, audio and diagnostics behaved as expected.
-- **Live signal, direct mode:** calls on both TS1 and TS2 were decoded with audio, a steady Color Code and no false "Encrypted"; a text message sent from a radio was decoded correctly; on a recording of a repeater (BS sourced) the slots were shown as TS1/TS2 from the CACH, with a steady Color Code, and a group call was decoded with its IDs and continuous audio; Voice in NFM and the Audio Talkgroups filter worked as described; a radio's Talker Alias was decoded.
 - **Not yet checked on air:**
   - Talker Alias from other radios and the other character formats (only one radio was tested);
   - GPS and LRRP;
