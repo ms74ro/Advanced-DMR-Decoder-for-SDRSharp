@@ -2,6 +2,12 @@
 
 Changes since the first public release (1.5.10).
 
+## 1.5.15
+
+- **Panel:** Select Tabs on Signal is on the same line as Show Calls on Waterfall.
+- **USBD location reports:** a Unified Single Block Data block carrying an LIP location report (service type 0) is shown as a Position in the list, with the position error, speed, direction of travel and the hashed source address of the radio; it is not shown when the radio reports its position error as not known (no valid fix). Other USBD content is still listed in hex.
+- **Checked against the standards:** the CSBK opcodes, the rate 1 data block layout and the CRC masks of rate 1 and USBD were confirmed against ETSI TS 102 361-4 and ETSI TS 102 361-1; the LIP field layout and coordinate scaling against ETSI TS 100 392-18-1. None of it was checked on air.
+
 ## 1.5.14
 
 - **Color Code** and **Ignore CC** (new boxes under Ignore Talkgroups): only calls on the listed color codes (0 to 15) are heard, or calls on the listed color codes are never heard (Ignore CC wins). Ignored calls are still listed. The square **CC** button next to each box opens a table of the 16 color codes (4 per row) with the tabs Listen and Ignore: the Color Code button opens Listen, the Ignore CC button opens Ignore.
