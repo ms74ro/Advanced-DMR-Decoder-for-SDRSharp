@@ -2,6 +2,13 @@
 
 Changes since the first public release (1.5.10).
 
+## 1.5.16
+
+- **Call log:** the CSV no longer has the Frequency (Hz) column. A log file that already exists keeps its old header, so use a new file name or delete the old file to get the new columns.
+- **Scrambled voice detection:** a weak signal with fades is no longer taken for scrambled (encrypted) voice. A call is marked Encrypted only after a whole superframe (5 voice bursts in a row) whose AMBE frames all fail their check; any valid frame starts the count again.
+- **Waterfall overlay:** the call box stays visible for 5 seconds after the signal stops, unless another transmission comes in that time.
+- **Waterfall overlay:** the call box has a thin white border.
+
 ## 1.5.15
 
 - **Panel:** Select Tabs on Signal is on the same line as Show Calls on Waterfall.
