@@ -48,7 +48,7 @@ The plugin's own windows, drawn by the plugin itself with sample data (no live s
 - **Tabs:** when a call or message is received (a repeater with no call, sending only Short LC rows, does not count), the DMR Calls and DMR Signal tabs are selected in SDR#, if the windows are open; 5 seconds after the last event or voice the previously selected tabs come back, unless you selected another tab meanwhile. Can be switched off with **Select Tabs on Signal**.
 - **Waterfall overlay:** the current call of each slot in a box beside the VFO, at the top of the waterfall.
 - **Station names:** callsign, first name and country next to each DMR ID, from a RadioID `user.csv` file.
-- **CSV call log:** start, duration, slot, Color Code, type, source, target, alias, encryption (with the PI header's algorithm and key), voice frames, BER, the station names of the source and (for private calls) the target, and the symbol SNR.
+- **CSV call log:** start, duration, slot, Color Code, type, source, target, alias, encryption (with the PI header's algorithm and key), voice frames, BER, frequency, the station names of the source and (for private calls) the target, and the symbol SNR.
 - **Signal diagnostics:**
   - frequency error (Hz), deviation of the +3 symbol (Hz) and sync correlation;
   - percentage of bits corrected by FEC;

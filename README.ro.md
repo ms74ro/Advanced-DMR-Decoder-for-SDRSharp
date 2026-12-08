@@ -50,7 +50,7 @@ Ferestrele proprii ale pluginului, desenate de plugin cu date de exemplu (fără
 - **SNR pe simboluri** pentru fiecare apel (dB), afișat la sfârșitul apelului și scris în jurnal.
 - **Taburi:** când se primește un apel sau un mesaj (un repetor fără apel, care trimite doar rânduri Short LC, nu contează), filele DMR Calls și DMR Signal sunt selectate în SDR#, dacă ferestrele sunt deschise; la 5 secunde după ultimul eveniment sau ultima voce revin filele selectate înainte, dacă între timp n-ai ales altă filă. Se poate opri cu **Select Tabs on Signal**.
 - **Afișare pe waterfall:** apelul curent al fiecărui slot, într-o casetă lângă VFO, sus pe waterfall.
-- **Jurnal de apeluri CSV:** start, durată, slot, CC, tip, sursă, destinație, alias, criptare, cadre de voce, BER, plus numele stației sursă și, la apelurile private, al destinației.
+- **Jurnal de apeluri CSV:** start, durată, slot, CC, tip, sursă, destinație, alias, criptare, cadre de voce, BER, frecvență, plus numele stației sursă și, la apelurile private, al destinației.
 - **Diagnostic de semnal:**
   - eroarea de frecvență (Hz), deviația simbolului +3 (Hz), corelația sync-ului;
   - procentul de biți corectați de FEC;
