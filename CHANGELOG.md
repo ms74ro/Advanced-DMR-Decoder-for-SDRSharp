@@ -2,6 +2,11 @@
 
 Changes since the first public release (1.5.10).
 
+## 1.5.17
+
+- **Call log:** the default file is now doc\dmr_calls.csv (it was doc\calls.csv). A new file is started; the old one stays as it is and nothing is copied from it. A path of your own is not changed.
+- **Settings:** the plugin's settings in SDRSharp.config are now named plugin.ms74ro.dmr.* (they were plugin.dmr.*). Existing settings are taken over at the first start; the old entries stay in the file, so an older version of the plugin still finds the settings it had before the update.
+
 ## 1.5.16
 
 - **Scrambled voice detection:** a weak signal with fades is no longer taken for scrambled (encrypted) voice. A call is marked Encrypted only after a whole superframe (5 voice bursts in a row) whose AMBE frames all fail their check; any valid frame starts the count again.
