@@ -2,6 +2,16 @@
 
 Changes since the first public release (1.5.10).
 
+## 1.5.18
+
+- **Panel:** Natural Voice (with Sel. I and Sel. II) is right below Auto Filter Audio.
+- **Natural Voice:** the word "experimental" is removed from the name of the box.
+- **Natural Voice:** Sel. I and Sel. II are round buttons, like the mode buttons of SDR#.
+- **DMR Calls:** with long station names the horizontal scroll bar now reaches the Details column, which keeps a minimum width instead of being squeezed to nothing.
+- **DMR Calls:** the corner between the two scroll bars is no longer a white square on a dark theme.
+- **Waterfall box:** a long station line is wrapped on two or three rows: the place (from the first parenthesis) on the second row, the alias on the same row if it fits, else on a third.
+- **Station names:** the last name and the place (city, state, country) are shown next to each DMR ID, for example `YO3ABC Mihai Serban (Cluj-Napoca, Cluj, Romania)`; parts that are empty in the RadioID file are left out. The same text is written to the call log.
+
 ## 1.5.17
 
 - **Call log:** the default file is now doc\dmr_calls.csv (it was doc\calls.csv). A new file is started; the old one stays as it is and nothing is copied from it. A path of your own is not changed.
