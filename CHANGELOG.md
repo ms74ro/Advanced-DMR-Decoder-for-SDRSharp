@@ -2,6 +2,15 @@
 
 Changes since the first public release (1.5.10).
 
+## 1.5.19
+
+- **DMR Calls:** the text of the two time slots is smaller and on three rows: the call, the place, then the alias and the Color Code.
+- **Weak signals:** a short fade no longer cuts the rest of the voice superframe (up to 0.3 s), splits the call or moves it to the other time slot; frames with a few bit errors are decoded instead of being replaced.
+- **Encryption:** a clear call is no longer marked Encrypted (and muted) after an encrypted one, or when the repeater sends Reverse Channel signalling. A wrong scrambled voice mark is removed as soon as clear voice is received.
+- **Color Code:** when another transmitter with a different Color Code takes over the channel, its voice is heard after 3 bursts.
+- **Direct mode:** two radios in the two time slots are each decoded with their own frequency error and deviation.
+- **Position:** a radio that reports "position not known" is no longer listed with a position.
+
 ## 1.5.18
 
 - **Panel:** Natural Voice (with Sel. I and Sel. II) is right below Auto Filter Audio.
