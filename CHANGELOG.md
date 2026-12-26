@@ -2,6 +2,11 @@
 
 Changes since the first public release (1.5.10).
 
+## 1.5.20
+
+- **Interrupted voice:** when a repeater sends the voice in pieces, with idle bursts between them, every voice burst it sends is now played (a third of them was dropped). The parts the repeater does not send cannot be recovered.
+- **Encryption:** the filler some repeaters send when the voice stops arriving is no longer taken for scrambled voice, so the call is not marked Encrypted.
+
 ## 1.5.19
 
 - **DMR Calls:** the text of the two time slots is smaller and on three rows: the call, the place, then the alias and the Color Code.
