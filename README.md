@@ -139,7 +139,7 @@ In SDR#, open the **Recording** plugin, select **Baseband** and record for 1 to 
 
 - **DMR Calls:**
   - one line per slot, showing the current call (group or private, target, source, talker alias, encryption) and the Color Code;
-  - a list of events: calls, call ends with their duration, talker aliases, positions, text messages, data packets and grants.
+  - a list of events: calls, call ends with their duration, talker aliases, positions, text messages, data packets and grants. **Autoscroll** (top right, on by default): the list follows the newest event; untick it to read older ones.
 - **DMR Signal:**
   - **Frequency Error:** the offset of the signal from the VFO;
   - **Deviation:** the level of the +3 symbol, nominally 1,944 Hz;

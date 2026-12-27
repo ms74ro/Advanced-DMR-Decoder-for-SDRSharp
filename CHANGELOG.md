@@ -2,6 +2,10 @@
 
 Changes since the first public release (1.5.10).
 
+## 1.5.21
+
+- **DMR Calls:** new **Autoscroll** box at the top right, on by default: the list follows the newest event. Untick it to read older ones; the rows shown then stay in place.
+
 ## 1.5.20
 
 - **Interrupted voice:** when a repeater sends the voice in pieces, with idle bursts between them, every voice burst it sends is now played (a third of them was dropped). The parts the repeater does not send cannot be recovered.

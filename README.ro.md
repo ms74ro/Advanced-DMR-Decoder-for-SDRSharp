@@ -142,7 +142,7 @@ Nu sunt implementate:
 
 - **DMR Calls:**
   - câte un rând pentru fiecare slot, cu apelul curent (grup sau privat, destinație, sursă, talker alias, criptare) și Color Code-ul;
-  - lista de evenimente: apeluri, sfârșituri de apel cu durata, talker alias, poziții, mesaje text, pachete de date, grant-uri.
+  - lista de evenimente: apeluri, sfârșituri de apel cu durata, talker alias, poziții, mesaje text, pachete de date, grant-uri. **Autoscroll** (dreapta sus, implicit bifat): lista urmărește cel mai nou eveniment; debifează ca să citești rândurile mai vechi.
 - **DMR Signal:**
   - **Frequency Error:** cât de departe e semnalul de VFO;
   - **Deviation:** nivelul simbolului +3, nominal 1.944 Hz;
